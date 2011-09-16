@@ -27,7 +27,7 @@ Here's a list of third-party extensions for Silex:
 * **Gravatar**: https://github.com/redpanda/silex-gravatar
 * **App Server**: https://github.com/jsor/SilexApplicationServerExtension
 * **Memcache**: https://github.com/RafalFilipek/MemcacheExtension
-* **Sorl**: https://github.com/mjakubowski/nutwerk-solr-extension
+* **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountExtension
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
