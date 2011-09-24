@@ -1,4 +1,4 @@
-Here's a list of third-party extensions for Silex:
+Here's a list of third-party service providers (extensions) for Silex:
 
 # Database
 
