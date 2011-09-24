@@ -33,5 +33,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Profiler**: https://github.com/RafalFilipek/ProfilerExtension
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingExtension
+* **Menu**: https://github.com/knplabs/KnpMenu
 * **Assetic, Gravatar, Embedly, Mandango, Markdown, Memcache, MongoDb, Predis**: https://github.com/fate/Silex-Extensions
 * **Fluxbb, Imagine, Snappy**: https://github.com/GromNaN/GromSilexExtensions
