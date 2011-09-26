@@ -26,13 +26,13 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Rest**: https://github.com/flintstones/Rest
 * **Gravatar**: https://github.com/redpanda/silex-gravatar
 * **App Server**: https://github.com/jsor/SilexApplicationServerExtension
-* **Memcache**: https://github.com/RafalFilipek/MemcacheExtension
+* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountExtension
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
-* **Profiler**: https://github.com/RafalFilipek/ProfilerExtension
-* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingExtension
+* **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
+* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Assetic, Gravatar, Embedly, Mandango, Markdown, Memcache, MongoDb, Predis**: https://github.com/fate/Silex-Extensions
 * **Fluxbb, Imagine, Snappy**: https://github.com/GromNaN/GromSilexExtensions
