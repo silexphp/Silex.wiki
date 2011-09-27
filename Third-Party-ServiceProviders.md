@@ -25,7 +25,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 * **Rest**: https://github.com/flintstones/Rest
 * **Gravatar**: https://github.com/redpanda/silex-gravatar
-* **App Server**: https://github.com/jsor/SilexApplicationServerExtension
+* **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountExtension
