@@ -1,7 +1,5 @@
 Here's a list of third-party service providers (extensions) for Silex:
 
-**Note:** any extension listed here ending with 'Extension' is out of date, and may require work to function properly.
-
 # Database
 
 * **Pomm**: https://github.com/chanmix51/PommExtension
