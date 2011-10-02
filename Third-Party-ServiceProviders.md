@@ -6,7 +6,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **DoctrineOrm**: https://github.com/flintstones/DoctrineOrm
 * **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension
 * **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexExtensions
-* **Predis**: https://github.com/nrk/PredisExtension
+* **Predis**: https://github.com/nrk/PredisServiceProvider
 * **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension
 * **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension
 * **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension
