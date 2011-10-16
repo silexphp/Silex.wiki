@@ -10,6 +10,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension
 * **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension
 * **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension
+* **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 
 # Templating
 
