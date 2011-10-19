@@ -15,7 +15,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 # Templating
 
 * **PHPTAL**: https://github.com/brtriver/PHPTALExtension
-* **Smarty**: https://github.com/FractalizeR/Silex/compare/SmartyExtension
+* **Smarty**: https://github.com/FractalizeR/Silex_SmartyServiceProvider
 * **HamlPHP**: https://github.com/hamlphp/Silex-HamlPHP
 
 # Config
