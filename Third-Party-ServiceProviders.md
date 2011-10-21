@@ -32,7 +32,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
-* **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountExtension
+* **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountServiceProvider
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
