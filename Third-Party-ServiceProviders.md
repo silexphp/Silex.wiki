@@ -41,3 +41,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Assetic, Gravatar, Embedly, Mandango, Markdown, Memcache, MongoDb, Predis**: https://github.com/fate/Silex-Extensions
 * **Fluxbb, Imagine, Snappy**: https://github.com/GromNaN/GromSilexExtensions
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
+* **LESS Provider**: https://github.com/DrBenton/Silex-Providers 
