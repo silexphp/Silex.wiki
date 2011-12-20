@@ -3,25 +3,25 @@ Here's a list of third-party service providers (extensions) for Silex:
 # Database
 
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
-* **DoctrineOrm**: https://github.com/flintstones/DoctrineOrm
+* **DoctrineOrm**: https://github.com/flintstones/DoctrineOrm  (outdated)
 * **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension
 * **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexExtensions
 * **Predis**: https://github.com/nrk/PredisServiceProvider
-* **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension
-* **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension
-* **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension
-* **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
+* **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension  (outdated)
+* **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension  (outdated)
+* **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension  (outdated)
+* **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon  (outdated)
 
 # Templating
 
-* **PHPTAL**: https://github.com/brtriver/PHPTALExtension
+* **PHPTAL**: https://github.com/brtriver/PHPTALExtension  (outdated)
 * **Smarty**: https://github.com/FractalizeR/Silex_SmartyServiceProvider
 * **HamlPHP**: https://github.com/hamlphp/Silex-HamlPHP
 
 # Config
 
-* **Config (ini)**: https://github.com/arturolinares/ConfigExtension
-* **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension
+* **Config (ini)**: https://github.com/arturolinares/ConfigExtension  (outdated)
+* **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
 * **Config (json)**: https://github.com/igorw/ConfigServiceProvider
 
 # Other
@@ -33,7 +33,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Discount (Markdown)**: https://github.com/geoffrey/SilexDiscountServiceProvider
-* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension
+* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
