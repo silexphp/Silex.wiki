@@ -42,6 +42,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Assetic, Gravatar, Embedly, Mandango, Markdown, Memcache, MongoDb, Predis**: https://github.com/fate/Silex-Extensions
-* **Fluxbb, Imagine, Snappy**: https://github.com/GromNaN/GromSilexExtensions
+* **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers 
