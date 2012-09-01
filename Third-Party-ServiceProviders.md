@@ -3,7 +3,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 # Database
 
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
-* **DoctrineOrm**: https://github.com/flintstones/DoctrineOrm  (outdated)
+* **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider
 * **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension
 * **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexServiceProviders
 * **Predis**: https://github.com/nrk/PredisServiceProvider
