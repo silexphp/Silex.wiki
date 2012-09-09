@@ -47,7 +47,10 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Markdown**: https://github.com/mheap/Silex-Markdown
 * **Predis**: https://github.com/mheap/Silex-Predis
-* **Embedly, Mandango, Memcache, MongoDb**: https://github.com/mheap/Silex-Extensions
+* **Mandango**: https://github.com/mheap/Silex-Mandango
+* **Memcache**: https://github.com/mheap/Silex-Memcache
+* **Embedly**: https://github.com/mheap/Silex-Embedly
+* **Mongo**: https://github.com/mheap/Silex-Mongo
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers 
