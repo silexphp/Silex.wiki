@@ -57,3 +57,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
 * **Symfony Filesystem** : https://github.com/romainneutron/Silex-Filesystem-Service-Provider
+* **Accept Header Routing** : https://github.com/Point5Foundry/accept-header-service-provider
