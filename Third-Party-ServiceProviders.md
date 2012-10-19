@@ -62,3 +62,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Symfony Filesystem** : https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Accept Header Routing** : https://github.com/Point5Foundry/accept-header-service-provider
 * **Autolinking** : https://github.com/nicl/Silex-Autolink
+* **General Purpose Caching**: https://github.com/CHH/cache-service-provider
