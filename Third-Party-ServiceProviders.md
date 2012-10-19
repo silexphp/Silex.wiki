@@ -48,6 +48,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Assetic**: https://github.com/mheap/Silex-Assetic
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Markdown**: https://github.com/mheap/Silex-Markdown
+* **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight - does not require symfony/framework-bundle)
 * **Predis**: https://github.com/mheap/Silex-Predis
 * **Mandango**: https://github.com/mheap/Silex-Mandango
 * **Memcache**: https://github.com/mheap/Silex-Memcache
@@ -60,3 +61,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
 * **Symfony Filesystem** : https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Accept Header Routing** : https://github.com/Point5Foundry/accept-header-service-provider
+* **Autolinking** : https://github.com/nicl/Silex-Autolink
