@@ -25,7 +25,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 # Config
 
-* **Config (ini)**: https://github.com/redefinelab/ConfigService
 * **Config (ini)**: https://github.com/arturolinares/ConfigExtension
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
 * **Config (json, yaml)**: https://github.com/igorw/ConfigServiceProvider
