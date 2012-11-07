@@ -63,3 +63,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Autolinking** : https://github.com/nicl/Silex-Autolink
 * **General Purpose Caching**: https://github.com/CHH/cache-service-provider
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
+* **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
