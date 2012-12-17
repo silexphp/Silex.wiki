@@ -56,6 +56,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Mongo**: https://github.com/mheap/Silex-Mongo
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
+* **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers 
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
