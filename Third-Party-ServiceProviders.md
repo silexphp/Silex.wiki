@@ -66,3 +66,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
+* **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
