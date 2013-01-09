@@ -6,15 +6,15 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **Doctrine Entities**: https://packagist.org/packages/kherge/entities
 * **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider (annotations only)
-* **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexServiceProviders (outdated) (depends on **both** orm and mongodb) 
 * **Doctrine MongoDB ODM**: https://github.com/romainneutron/MongoDB-ODM-Silex-Provider
-* **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension (outdated)
 * **Predis**: https://github.com/nrk/PredisServiceProvider
 * **Propel1**: https://github.com/propelorm/PropelServiceProvider
+* **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
+* **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexServiceProviders (outdated) (depends on **both** orm and mongodb)
+* **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension (outdated)
 * **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension  (outdated)
 * **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension  (outdated)
 * **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension  (outdated)
-* **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 
 # Templating
 
@@ -27,9 +27,9 @@ Here's a list of third-party service providers (extensions) for Silex:
 # Config
 
 * **Config (ini)**: https://github.com/arturolinares/ConfigExtension
-* **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
 * **Config (json, yaml)**: https://github.com/igorw/ConfigServiceProvider
 * **Wisdom (ini, json, yaml)**: https://github.com/kherge/Wisdom
+* **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
 
 # Other
 
@@ -40,7 +40,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
-* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
@@ -66,3 +65,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **General Purpose Caching**: https://github.com/CHH/cache-service-provider
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
+* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
