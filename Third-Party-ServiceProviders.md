@@ -33,6 +33,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 # Other
 
+* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Rest**: https://github.com/flintstones/Rest
 * **Buzz**: https://github.com/marcw/silex-buzz-extension
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
