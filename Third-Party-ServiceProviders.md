@@ -68,3 +68,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
+* **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
