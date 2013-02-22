@@ -71,3 +71,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider
+* **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
