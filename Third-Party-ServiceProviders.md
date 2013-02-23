@@ -30,6 +30,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
 * **Wisdom (ini, json, yaml)**: https://github.com/kherge/Wisdom
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
+* **Config (json)**: https://github.com/spantaleev/silex-provider-config
 
 # Other
 
