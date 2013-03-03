@@ -74,3 +74,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
+* **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
