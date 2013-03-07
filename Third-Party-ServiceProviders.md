@@ -24,6 +24,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **HamlPHP**: https://github.com/hamlphp/Silex-HamlPHP
 * **XSLTemplate**: https://github.com/kucherenko/Silex-XSLTemplate
 * **Symfony PhpEngine**: https://github.com/litek/silex-php-engine
+* **Mustache.php**: https://github.com/concedra/silex-mustache
 
 # Config
 
