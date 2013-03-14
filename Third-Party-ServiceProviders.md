@@ -35,7 +35,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Config (json)**: https://github.com/spantaleev/silex-provider-config
 
 # Other
-
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Rest**: https://github.com/flintstones/Rest
 * **Buzz**: https://github.com/marcw/silex-buzz-extension
@@ -77,3 +76,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
+* **Damnit**: https://github.com/filp/damnit
