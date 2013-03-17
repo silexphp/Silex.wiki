@@ -76,4 +76,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
-* **Damnit**: https://github.com/filp/damnit
+* **Whoops**: https://github.com/filp/whoops
