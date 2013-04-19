@@ -78,3 +78,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
 * **Whoops**: https://github.com/filp/whoops
+* **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
