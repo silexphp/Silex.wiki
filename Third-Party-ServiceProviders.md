@@ -79,3 +79,4 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
 * **Whoops**: https://github.com/filp/whoops
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
+* **Twitter**: https://github.com/erikaheidi/ttools
