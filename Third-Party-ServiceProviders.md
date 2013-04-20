@@ -36,47 +36,47 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
 
 # Other
-* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
-* **Rest**: https://github.com/flintstones/Rest
-* **Buzz**: https://github.com/marcw/silex-buzz-extension
-* **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
-* **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider
-* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
-* **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
-* **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
-* **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
-* **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
-* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
-* **Menu**: https://github.com/knplabs/KnpMenu
-* **Assetic**: https://github.com/mheap/Silex-Assetic
-* **Gravatar**: https://github.com/mheap/Silex-Gravatar
-* **Markdown**: https://github.com/mheap/Silex-Markdown
-* **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight - does not require symfony/framework-bundle)
-* **Predis**: https://github.com/mheap/Silex-Predis
-* **Mandango**: https://github.com/mheap/Silex-Mandango
-* **Memcache**: https://github.com/mheap/Silex-Memcache
-* **Embedly**: https://github.com/mheap/Silex-Embedly
-* **Mongo**: https://github.com/mheap/Silex-Mongo
-* **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
-* **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
-* **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
-* **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
-* **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers 
-* **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
-* **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
-* **Symfony Filesystem** : https://github.com/romainneutron/Silex-Filesystem-Service-Provider
-* **Accept Header Routing** : https://github.com/Point5Foundry/accept-header-service-provider
-* **Autolinking** : https://github.com/nicl/Silex-Autolink
-* **General Purpose Caching**: https://github.com/CHH/cache-service-provider
-* **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
-* **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
-* **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
-* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)
-* **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
-* **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider
-* **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
-* **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
-* **PJAX**: https://github.com/spantaleev/silex-provider-pjax
-* **Whoops**: https://github.com/filp/whoops
-* **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
-* **Twitter**: https://github.com/erikaheidi/ttools
+* **Accept Header Routing** : https://github.com/Point5Foundry/accept-header-service-provider     
+* **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider       
+* **Assetic**: https://github.com/mheap/Silex-Assetic        
+* **Autolinking** : https://github.com/nicl/Silex-Autolink       
+* **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex     
+* **Buzz**: https://github.com/marcw/silex-buzz-extension        
+* **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider       
+* **Embedly**: https://github.com/mheap/Silex-Embedly        
+* **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider       
+* **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider       
+* **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)      
+* **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider        
+* **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider        
+* **General Purpose Caching**: https://github.com/CHH/cache-service-provider      
+* **Gravatar**: https://github.com/redpanda/GravatarServiceProvider        
+* **Gravatar**: https://github.com/mheap/Silex-Gravatar        
+* **Guzzle**: https://github.com/guzzle/guzzle-silex-extension        
+* **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider       
+* **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider       
+* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider        
+* **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider        
+* **Mandango**: https://github.com/mheap/Silex-Mandango        
+* **Markdown**: https://github.com/mheap/Silex-Markdown        
+* **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)  
+* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider        
+* **Memcache**: https://github.com/mheap/Silex-Memcache        
+* **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider        
+* **Menu**: https://github.com/knplabs/KnpMenu        
+* **Mongo**: https://github.com/mheap/Silex-Mongo        
+* **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider        
+* **PJAX**: https://github.com/spantaleev/silex-provider-pjax        
+* **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider        
+* **Predis**: https://github.com/mheap/Silex-Predis        
+* **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider        
+* **ReCaptcha**: https://github.com/romainneutron/ReCaptcha        
+* **RenderResponse**: https://github.com/tyaga/RenderResponseExtension  (outdated)      
+* **Rest**: https://github.com/flintstones/Rest        
+* **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension        
+* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler       
+* **Symfony Filesystem** : https://github.com/romainneutron/Silex-Filesystem-Service-Provider      
+* **Twitter**: https://github.com/erikaheidi/ttools        
+* **Whoops**: https://github.com/filp/whoops        
+* **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
+* **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider  
