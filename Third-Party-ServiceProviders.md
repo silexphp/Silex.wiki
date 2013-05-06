@@ -16,6 +16,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension  (outdated)
 * **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension  (outdated)
 * **Doctrine MongoDB**: https://github.com/spantaleev/silex-provider-doctrine-mongodb  (not the ODM)
+* **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 
 # Templating
 
