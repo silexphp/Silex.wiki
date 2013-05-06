@@ -66,7 +66,8 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider        
 * **Menu**: https://github.com/knplabs/KnpMenu        
 * **Mongo**: https://github.com/mheap/Silex-Mongo        
-* **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider        
+* **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider  
+* **PiwikProxy**: https://github.com/tiraeth/piwik-proxy-service-provider
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax        
 * **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider        
 * **Predis**: https://github.com/mheap/Silex-Predis        
