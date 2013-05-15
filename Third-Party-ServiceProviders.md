@@ -32,7 +32,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 * **Config (ini)**: https://github.com/arturolinares/ConfigExtension
 * **Config (json)**: https://github.com/spantaleev/silex-provider-config
-* **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
+* **Config (php, json, yaml, toml)**: https://github.com/igorw/ConfigServiceProvider
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension  (outdated)
 * **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
 
