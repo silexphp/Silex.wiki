@@ -7,7 +7,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Doctrine MongoDB**: https://github.com/spantaleev/silex-provider-doctrine-mongodb (not the ODM)
 * **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider (annotations only)
-* **Doctrine Registry** https://github.com/dominikzogg/doctrine-orm-registry-manager-provider
+* **Doctrine ORM Manager Registry** https://github.com/dominikzogg/doctrine-orm-manager-registry-provider
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
