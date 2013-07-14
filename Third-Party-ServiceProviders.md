@@ -84,6 +84,8 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Rest**: https://github.com/flintstones/Rest
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
+* **Saxulum Controller**: https://github.com/saxulum/saxulum-controller-provider
+* **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Twitter**: https://github.com/erikaheidi/ttools
@@ -91,7 +93,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **Sentry**: https://github.com/moriony/silex-sentry-provider
-* **Controller**: https://github.com/saxulum/saxulum-controller-provider
 
 #### Outdated
 
