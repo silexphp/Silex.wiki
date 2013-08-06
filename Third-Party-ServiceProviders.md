@@ -13,6 +13,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
 * **Propel1**: https://github.com/propelorm/PropelServiceProvider
+* **Spot**: https://github.com/psamatt/SpotServiceProvider
 
 #### Outdated
 
