@@ -96,6 +96,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **Sentry**: https://github.com/moriony/silex-sentry-provider
+* **StatsD**: https://github.com/php-loep/statsd
 
 #### Outdated
 
