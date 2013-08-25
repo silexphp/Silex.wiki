@@ -83,6 +83,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider
 * **Predis**: https://github.com/mheap/Silex-Predis
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
+* **QR**: https://github.com/gonzalo123/qrserviceprovider
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Rest**: https://github.com/flintstones/Rest
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
