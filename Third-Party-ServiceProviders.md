@@ -72,6 +72,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Markdown**: https://github.com/mheap/Silex-Markdown
 * **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
 * **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
+* **Mcrypt**: https://github.com/psamatt/McryptServiceProvider
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
