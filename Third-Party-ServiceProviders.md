@@ -14,6 +14,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Predis**: https://github.com/nrk/PredisServiceProvider
 * **Propel1**: https://github.com/propelorm/PropelServiceProvider
 * **Spot**: https://github.com/psamatt/SpotServiceProvider
+* **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
 
 #### Outdated
 
