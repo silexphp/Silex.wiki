@@ -62,6 +62,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **General Purpose Caching**: https://github.com/CHH/cache-service-provider
+* **Google App Engine Login**: https://github.com/gonzalo123/silex-gae-login-provider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
