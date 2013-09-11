@@ -46,9 +46,15 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension
 
-# Other
+# Routing
 
 * **Accept Header Routing**: https://github.com/Point5Foundry/accept-header-service-provider
+* **Advanced Silex Routing**: https://github.com/project-a/Silex-Routing
+* **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
+* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
+
+# Other
+
 * **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider
 * **Assetic**: https://github.com/mheap/Silex-Assetic
 * **Autolinking**: https://github.com/nicl/Silex-Autolink
@@ -66,9 +72,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
-* **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
-* **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
 * **Mandango**: https://github.com/mheap/Silex-Mandango
 * **Markdown**: https://github.com/mheap/Silex-Markdown
