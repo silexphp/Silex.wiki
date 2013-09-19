@@ -75,6 +75,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
+* **Managed-Service**: https://github.com/DerManoMann/managed-service
 * **Mandango**: https://github.com/mheap/Silex-Mandango
 * **Markdown**: https://github.com/mheap/Silex-Markdown
 * **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
