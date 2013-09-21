@@ -67,8 +67,10 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
 * **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
+* **Faker**: https://github.com/K-Phoen/FakerServiceProvider
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **General Purpose Caching**: https://github.com/CHH/cache-service-provider
+* **Geocoder**: https://github.com/geocoder-php/GeocoderServiceProvider
 * **Google App Engine Login**: https://github.com/gonzalo123/silex-gae-login-provider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
@@ -86,6 +88,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Mongo**: https://github.com/mheap/Silex-Mongo
+* **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **PiwikProxy**: https://github.com/tiraeth/piwik-proxy-service-provider
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
