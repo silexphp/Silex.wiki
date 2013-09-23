@@ -90,6 +90,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Mongo**: https://github.com/mheap/Silex-Mongo
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
+* **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **PiwikProxy**: https://github.com/tiraeth/piwik-proxy-service-provider
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
