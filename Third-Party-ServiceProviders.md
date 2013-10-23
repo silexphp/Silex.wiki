@@ -63,6 +63,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **Buzz**: https://github.com/marcw/silex-buzz-extension
 * **Symfony Console**: https://github.com/LExpress/ConsoleServiceProvider#readme
+* **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
 * **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
