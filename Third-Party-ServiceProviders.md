@@ -57,6 +57,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 
 # Other
 
+* **Airbrake**: https://github.com/merqlove/airbrake-silex-service-provider
 * **App Server**: https://github.com/jsor/SilexApplicationServerServiceProvider
 * **Assetic**: https://github.com/mheap/Silex-Assetic
 * **Autolinking**: https://github.com/nicl/Silex-Autolink
