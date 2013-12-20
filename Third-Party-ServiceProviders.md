@@ -5,6 +5,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Doctrine Entities**: https://packagist.org/packages/kherge/entities
 * **Doctrine MongoDB ODM**: https://github.com/romainneutron/MongoDB-ODM-Silex-Provider
 * **Doctrine MongoDB**: https://github.com/spantaleev/silex-provider-doctrine-mongodb (not the ODM)
+* **Doctrine MongoDB**: https://github.com/saxulum/saxulum-doctrine-mongodb-provider (no ODM, Multiconnection Support)
 * **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider (annotations only)
 * **Doctrine ORM Manager Registry** https://github.com/dominikzogg/doctrine-orm-manager-registry-provider
