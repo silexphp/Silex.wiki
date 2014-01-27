@@ -118,6 +118,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
+* **Thumbnail Generator**: https://github.com/fzerorubigd/silex-lazy-thumbnail-generator
 * **Twitter**: https://github.com/erikaheidi/ttools
 * **Whoops**: https://github.com/filp/whoops
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
