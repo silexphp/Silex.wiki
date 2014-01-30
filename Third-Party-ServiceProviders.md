@@ -114,6 +114,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Saxulum Console**: https://github.com/saxulum/saxulum-console
 * **Saxulum Controller**: https://github.com/saxulum/saxulum-controller-provider
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
+* **Saxulum Translation**: https://github.com/saxulum/saxulum-translation-provider
 * **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
