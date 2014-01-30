@@ -56,6 +56,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
 * **Routing Service Provider**: https://github.com/marcojanssen/silex-routing-service-provider
+* **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 
 # Other
 
@@ -113,7 +114,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Saxulum Assetic Twig**: https://github.com/saxulum/saxulum-assetic-twig-provider
 * **Saxulum Console**: https://github.com/saxulum/saxulum-console
 * **Saxulum Controller**: https://github.com/saxulum/saxulum-controller-provider
-* **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 * **Saxulum Translation**: https://github.com/saxulum/saxulum-translation-provider
 * **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
