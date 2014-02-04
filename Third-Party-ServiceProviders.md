@@ -100,6 +100,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
 * **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
+* **PHP Console**: https://github.com/barbushin/php-console-silex
 * **Pimple data collector** (use with WebProfiler): https://github.com/bangpound/pimple-data-collector
 * **PiwikProxy**: https://github.com/tiraeth/piwik-proxy-service-provider
 * **PJAX**: https://github.com/spantaleev/silex-provider-pjax
