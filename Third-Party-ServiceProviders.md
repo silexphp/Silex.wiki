@@ -97,6 +97,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Mongo**: https://github.com/mheap/Silex-Mongo
+* **Monolog** (extended service provider): https://github.com/Ibsciss/supermonolog-service-provider
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
 * **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
