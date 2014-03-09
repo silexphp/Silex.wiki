@@ -109,6 +109,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Predis**: https://github.com/mheap/Silex-Predis
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
 * **QR**: https://github.com/gonzalo123/qrserviceprovider
+* **Rackspace Opencloud**: https://github.com/boxlight/php-opencloud-service-provider
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Rest**: https://github.com/flintstones/Rest
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
