@@ -58,6 +58,13 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Routing Service Provider**: https://github.com/marcojanssen/silex-routing-service-provider
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 
+# Caching
+
+* **General Purpose Caching**: https://github.com/CHH/cache-service-provider
+* **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
+* **Memcache**: https://github.com/mheap/Silex-Memcache
+* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
+
 # Other
 
 * **Airbrake**: https://github.com/merqlove/airbrake-silex-service-provider
@@ -78,7 +85,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
 * **Faker**: https://github.com/K-Phoen/FakerServiceProvider
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
-* **General Purpose Caching**: https://github.com/CHH/cache-service-provider
 * **Geocoder**: https://github.com/geocoder-php/GeocoderServiceProvider
 * **Google App Engine Login**: https://github.com/gonzalo123/silex-gae-login-provider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
@@ -92,9 +98,6 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
 * **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
 * **Mcrypt**: https://github.com/psamatt/McryptServiceProvider
-* **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
-* **Memcache**: https://github.com/mheap/Silex-Memcache
-* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Mongo**: https://github.com/mheap/Silex-Mongo
 * **Monolog** (extended service provider): https://github.com/Ibsciss/supermonolog-service-provider
