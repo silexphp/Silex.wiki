@@ -79,6 +79,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
+* **Environment**: https://github.com/simblo/environment-service-provider
 * **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
 * **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
 * **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
