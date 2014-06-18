@@ -56,6 +56,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Advanced Silex Routing**: https://github.com/project-a/Silex-Routing
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
+* **Routing Annotations**: https://github.com/danadesrosiers/silex-annotation-provider
 * **Routing Service Provider**: https://github.com/marcojanssen/silex-routing-service-provider
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 
