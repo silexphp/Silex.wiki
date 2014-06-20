@@ -90,6 +90,7 @@ Here's a list of third-party service providers (extensions) for Silex:
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **Geocoder**: https://github.com/geocoder-php/GeocoderServiceProvider
 * **Google App Engine Login**: https://github.com/gonzalo123/silex-gae-login-provider
+* **Google Authenticator**: https://github.com/t-keller/GoogleAuthenticatorProvider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
