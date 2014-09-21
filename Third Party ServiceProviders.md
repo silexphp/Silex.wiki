@@ -102,7 +102,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Markdown**: https://github.com/mheap/Silex-Markdown
 * **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
 * **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
-* **MarkdownExtra and SmartyPantsTypographer**: https://github.com/freepius44/php-richtext (uses [michelf/php-markdown](https://github.com/michelf/php-markdown) and [michelf/php-smartypants](https://github.com/michelf/php-smartypants) packages)
+* **MarkdownExtra and SmartyPantsTypographer**: https://github.com/freepius44/php-richtext (uses [michelf/php-markdown](https://github.com/michelf/php-markdown) and [michelf/php-smartypants](https://github.com/michelf/php-smartypants) packages) => for *Silex 2.0*!
 * **Mcrypt**: https://github.com/psamatt/McryptServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Mongo**: https://github.com/mheap/Silex-Mongo
