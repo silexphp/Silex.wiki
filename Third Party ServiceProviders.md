@@ -12,6 +12,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Doctrine ORM Manager Registry** https://github.com/saxulum/saxulum-doctrine-orm-manager-registry-provider
 * **Illuminate Database**: https://packagist.org/packages/mattkirwan/illuminate-database-silex-service-provider
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
+* **Mongo**: https://github.com/mheap/Silex-Mongo
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
@@ -68,6 +69,13 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 
+# Text formatting
+
+* **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
+* **Markdown**: https://github.com/mheap/Silex-Markdown
+* **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
+* **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
+
 # Other
 
 * **Airbrake**: https://github.com/merqlove/airbrake-silex-service-provider
@@ -79,7 +87,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Symfony Console**: https://github.com/LExpress/ConsoleServiceProvider#readme
 * **Content Negotiation**: https://github.com/jdesrosiers/silex-conneg-provider
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
-* **Discount (Markdown)**: https://github.com/ubermuda/SilexDiscountServiceProvider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
 * **Environment**: https://github.com/simblo/environment-service-provider
 * **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
@@ -99,13 +106,8 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
 * **Managed-Service**: https://github.com/DerManoMann/managed-service
 * **Mandango**: https://github.com/mheap/Silex-Mandango
-* **Markdown**: https://github.com/mheap/Silex-Markdown
-* **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
-* **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
-* **MarkdownExtra and SmartyPantsTypographer**: https://github.com/freepius44/php-richtext (uses [michelf/php-markdown](https://github.com/michelf/php-markdown) and [michelf/php-smartypants](https://github.com/michelf/php-smartypants) packages) => for *Silex 2.0*!
 * **Mcrypt**: https://github.com/psamatt/McryptServiceProvider
 * **Menu**: https://github.com/knplabs/KnpMenu
-* **Mongo**: https://github.com/mheap/Silex-Mongo
 * **Monolog** (extended service provider): https://github.com/Ibsciss/supermonolog-service-provider
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
 * **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
