@@ -126,9 +126,9 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Rest**: https://github.com/flintstones/Rest
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
-* **Saxulum Bundle**: https://github.com/saxulum/saxulum-bundle-provider
 * **Saxulum Assetic Twig**: https://github.com/saxulum/saxulum-assetic-twig-provider
 * **Saxulum Bootstrap**: https://github.com/saxulum/saxulum-bootstrap-provider
+* **Saxulum Bundle**: https://github.com/saxulum/saxulum-bundle-provider
 * **Saxulum Console**: https://github.com/saxulum/saxulum-console
 * **Saxulum Controller**: https://github.com/saxulum/saxulum-controller-provider
 * **Saxulum Translation**: https://github.com/saxulum/saxulum-translation-provider
