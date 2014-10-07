@@ -21,6 +21,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Console
 
-* **Symfony Console (saxulum)**: https://github.com/saxulum/saxulum-console
+* **Symfony Console (saxulum)**: https://packagist.org/packages/saxulum/saxulum-console
 
 # Other
