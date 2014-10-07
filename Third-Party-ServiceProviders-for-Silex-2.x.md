@@ -1,5 +1,13 @@
 Here's a list of third-party service providers (extensions) for Silex 2.x:
 
+# Caching
+
+# Config
+
+# Console
+
+* **Symfony Console (saxulum)**: https://packagist.org/packages/saxulum/saxulum-console
+
 # Database
 
 * **Doctrine Mongodb Provider (saxulum)**: https://github.com/saxulum/saxulum-doctrine-mongodb-provider
@@ -7,21 +15,13 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Doctrine ORM Provider (dflydev)**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **Doctrine ORM Manager Registry Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-orm-manager-registry-provider
 
-# Templating
-
-# Config
-
 # Routing
 
-# Caching
+# Templating
 
 # Text formatting
 
 * **Autolinking**: https://github.com/freepius44/Silex-Autolink (*Silex 2.0* adaptation of [Nicl](https://github.com/nicl/Silex-Autolink) package)
 * **MarkdownExtra and SmartyPantsTypographer**: https://github.com/freepius44/php-richtext (uses [michelf/php-markdown](https://github.com/michelf/php-markdown) and [michelf/php-smartypants](https://github.com/michelf/php-smartypants) packages)
-
-# Console
-
-* **Symfony Console (saxulum)**: https://packagist.org/packages/saxulum/saxulum-console
 
 # Other
