@@ -17,6 +17,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Text formatting
 
+* **Autolinking**: https://github.com/freepius44/Silex-Autolink (*Silex 2.0* adaptation of [Nicl](https://github.com/nicl/Silex-Autolink) package)
 * **MarkdownExtra and SmartyPantsTypographer**: https://github.com/freepius44/php-richtext (uses [michelf/php-markdown](https://github.com/michelf/php-markdown) and [michelf/php-smartypants](https://github.com/michelf/php-smartypants) packages)
 
 # Console
