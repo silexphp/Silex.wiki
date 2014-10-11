@@ -10,8 +10,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Database
 
-* **Doctrine Mongodb Provider (saxulum)**: https://github.com/saxulum/saxulum-doctrine-mongodb-provider
-* **Doctrine Mongodb ODM Provider (saxulum)**: https://github.com/saxulum/saxulum-doctrine-mongodb-odm-provider
+* **Doctrine Mongodb Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-mongodb-provider
+* **Doctrine Mongodb ODM Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-mongodb-odm-provider
 * **Doctrine ORM Provider (dflydev)**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **Doctrine ORM Manager Registry Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-orm-manager-registry-provider
 
