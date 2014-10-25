@@ -32,4 +32,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Translation (saxulum)**: https://packagist.org/packages/saxulum/saxulum-translation-provider
 
+# Validation
+
+* **Validator (saxulum)**: https://packagist.org/packages/saxulum/saxulum-validator-provider
+
 # Other
