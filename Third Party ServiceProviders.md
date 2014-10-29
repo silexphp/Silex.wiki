@@ -123,6 +123,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **RabbitMQ (AMQP)**: https://github.com/fiunchinho/rabbitmq-service-provider
 * **Rackspace Opencloud**: https://github.com/boxlight/php-opencloud-service-provider
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
+* **Respect/Validation**: https://github.com/royopa/respect-validation-service-provider
 * **Rest**: https://github.com/flintstones/Rest
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
