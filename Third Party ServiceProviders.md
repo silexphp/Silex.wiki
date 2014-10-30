@@ -76,7 +76,8 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Markdown**: https://github.com/nicl/Silex-Markdown (lightweight 0 does not require symfony/framework-bundle)
 * **Markdown**: https://github.com/ronanguilloux/SilexMarkdownServiceProvider (for [michelf/php-markdown](https://github.com/michelf/php-markdown) lib)
 
-#### Payments
+# Payments
+
 * **PayumProvider**: https://github.com/Payum/PayumSilexProvider
 
 # Other
