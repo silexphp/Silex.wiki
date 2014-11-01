@@ -130,6 +130,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Respect/Validation**: https://github.com/royopa/respect-validation-service-provider
 * **Rest**: https://github.com/flintstones/Rest
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
+* **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Saxulum Assetic Twig**: https://github.com/saxulum/saxulum-assetic-twig-provider
 * **Saxulum Bootstrap**: https://github.com/saxulum/saxulum-bootstrap-provider
