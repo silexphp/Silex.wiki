@@ -115,7 +115,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Monolog** (extended service provider): https://github.com/Ibsciss/supermonolog-service-provider
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
 * **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
-* **Pagination (Wrapper of KnpPaginatorBundle)** https://github.com/qckanemoto/PaginationServiceProvider
+* **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/qckanemoto/PaginationServiceProvider
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **PHP Console**: https://github.com/barbushin/php-console-silex
 * **Pimple data collector** (use with WebProfiler): https://github.com/bangpound/pimple-data-collector
@@ -146,6 +146,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Thumbnail Generator**: https://github.com/fzerorubigd/silex-lazy-thumbnail-generator
+* **Twig templated Swift_Message builder**: https://github.com/qckanemoto/TwigMessageServiceProvider
 * **Twitter**: https://github.com/erikaheidi/ttools
 * **Whoops**: https://github.com/filp/whoops
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
