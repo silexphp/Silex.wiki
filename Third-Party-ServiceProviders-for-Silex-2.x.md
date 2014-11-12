@@ -19,6 +19,10 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Doctrine ORM Provider (dflydev)**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **Doctrine ORM Manager Registry Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-orm-manager-registry-provider
 
+# Developer tools
+
+* **Whoops Provider (texthtml)**: https://packagist.org/packages/texthtml/whoops-silex
+
 # Routing
 
 # Templating
