@@ -146,7 +146,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Thumbnail Generator**: https://github.com/fzerorubigd/silex-lazy-thumbnail-generator
-* **Twig templated Swift_Message builder**: https://github.com/qckanemoto/TwigMessageServiceProvider
+* **Twig templated Swift_Message builder**: https://github.com/qckanemoto/TwiggedSwiftMessageServiceProvider
 * **Twitter**: https://github.com/erikaheidi/ttools
 * **Whoops**: https://github.com/filp/whoops
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
