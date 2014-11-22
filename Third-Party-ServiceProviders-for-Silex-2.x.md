@@ -25,6 +25,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Routing
 
+* **Advanced Silex Routing**: https://github.com/chili-labs/Silex-Routing
+
 # Templating
 
 # Text formatting
