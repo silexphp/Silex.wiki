@@ -55,7 +55,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 # Routing
 
 * **Accept Header Routing**: https://github.com/Point5Foundry/accept-header-service-provider
-* **Advanced Silex Routing**: https://github.com/project-a/Silex-Routing
+* **Advanced Silex Routing**: https://github.com/chili-labs/Silex-Routing
 * **I18n Routing**: https://github.com/umpirsky/I18nRoutingServiceProvider
 * **JavascriptRouting**: https://github.com/RafalFilipek/JavascriptRoutingServiceProvider
 * **Routing Annotations**: https://github.com/danadesrosiers/silex-annotation-provider
