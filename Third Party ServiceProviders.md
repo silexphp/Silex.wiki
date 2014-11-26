@@ -68,6 +68,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
+* **Zend Cache**: https://github.com/devsdmf/silex-zend-cache-provider
 
 # Text formatting
 
