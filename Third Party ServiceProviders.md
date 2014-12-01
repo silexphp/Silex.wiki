@@ -10,6 +10,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider (annotations only)
 * **Doctrine ORM Manager Registry** https://github.com/saxulum/saxulum-doctrine-orm-manager-registry-provider
+* **Idiorm** https://github.com/arseniew/silex-idiorm-provider
 * **Illuminate Database**: https://packagist.org/packages/mattkirwan/illuminate-database-silex-service-provider
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 * **Mongo**: https://github.com/mheap/Silex-Mongo
