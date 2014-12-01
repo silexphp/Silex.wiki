@@ -45,3 +45,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Validator (saxulum)**: https://packagist.org/packages/saxulum/saxulum-validator-provider
 
 # Other
+
+* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
+* **Symfony VarDumper** (use WebProfiler): https://github.com/jeromemacias/Silex-Debug
