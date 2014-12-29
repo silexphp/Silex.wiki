@@ -82,6 +82,11 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 * **PayumProvider**: https://github.com/Payum/PayumSilexProvider
 
+# Search
+
+* **ElasticsearchServiceProvider**: https://github.com/xmarcos/ElasticsearchServiceProvider for the official Elasticsearch Client.
+* **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
+
 # Other
 
 * **Airbrake**: https://github.com/merqlove/airbrake-silex-service-provider
@@ -95,7 +100,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
 * **Environment**: https://github.com/simblo/environment-service-provider
-* **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
 * **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
 * **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
