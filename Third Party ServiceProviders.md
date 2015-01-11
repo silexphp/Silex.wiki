@@ -1,31 +1,41 @@
 Here's a list of third-party service providers (extensions) for Silex 1.x:
 
+* [Database](#database)
+* [Templating](#templating)
+* [Config](#config)
+* [Routing](#routing)
+* [Caching](#caching)
+* [Text formatting](#text-formatting)
+* [Payments](#payments)
+* [Search](#search)
+* [Other](#other)
+
 # Database
 
 * **Doctrine Entities**: https://packagist.org/packages/kherge/entities
-* **Doctrine MongoDB ODM**: https://github.com/romainneutron/MongoDB-ODM-Silex-Provider
-* **Doctrine MongoDB**: https://github.com/spantaleev/silex-provider-doctrine-mongodb (not the ODM)
 * **Doctrine MongoDB**: https://github.com/saxulum/saxulum-doctrine-mongodb-provider (no ODM, Multiconnection Support)
+* **Doctrine MongoDB**: https://github.com/spantaleev/silex-provider-doctrine-mongodb (not the ODM)
+* **Doctrine MongoDB ODM**: https://github.com/romainneutron/MongoDB-ODM-Silex-Provider
 * **Doctrine MongoDB ODM**: https://github.com/saxulum/saxulum-doctrine-mongodb-odm-provider (Multiconnection Support)
-* **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **DoctrineOrm**: https://github.com/palmasev/DoctrineORMServiceProvider (annotations only)
+* **Doctrine ORM**: https://packagist.org/packages/dflydev/doctrine-orm-service-provider
 * **Doctrine ORM Manager Registry** https://github.com/saxulum/saxulum-doctrine-orm-manager-registry-provider
 * **Idiorm** https://github.com/arseniew/silex-idiorm-provider
 * **Illuminate Database**: https://packagist.org/packages/mattkirwan/illuminate-database-silex-service-provider
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 * **Mongo**: https://github.com/mheap/Silex-Mongo
+* **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
-* **Propel1**: https://github.com/propelorm/PropelServiceProvider
-* **Spot**: https://github.com/psamatt/SpotServiceProvider
-* **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
+* **PropelServiceProvider**: https://github.com/propelorm/PropelServiceProvider
 * **Respect/Relational**: https://github.com/williancarminato/respect-relational-silex-provider
+* **Spot**: https://github.com/psamatt/SpotServiceProvider
 
 #### Outdated
 
-* **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension
 * **Doctrine, DoctrineMongoDb**: https://github.com/docteurklein/SilexServiceProviders (depends on **both** orm and mongodb)
+* **Doctrine**: https://github.com/mjakubowski/nutwerk-orm-extension
 * **MariaQuery**: https://github.com/fspillner/MariaQuerySilexExtension
 * **Mongo (DoctrineOdm)**: https://github.com/madiedinro/MongoExtension
 * **PHP-ActiveRecord**: https://github.com/RafalFilipek/ActiveRecordExtension
@@ -84,8 +94,9 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 # Search
 
-* **ElasticsearchServiceProvider**: https://github.com/xmarcos/ElasticsearchServiceProvider for the official Elasticsearch Client.
 * **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
+* **ElasticsearchServiceProvider**: https://github.com/xmarcos/ElasticsearchServiceProvider for the official Elasticsearch Client.
+* **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 
 # Other
 
@@ -95,7 +106,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Autolinking**: https://github.com/nicl/Silex-Autolink
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **Buzz**: https://github.com/marcw/silex-buzz-extension
-* **Symfony Console**: https://github.com/LExpress/ConsoleServiceProvider#readme
 * **Content Negotiation**: https://github.com/jdesrosiers/silex-conneg-provider
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
@@ -120,7 +130,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Menu**: https://github.com/knplabs/KnpMenu
 * **Monolog** (extended service provider): https://github.com/Ibsciss/supermonolog-service-provider
 * **Negotiation**: https://github.com/K-Phoen/NegotiationServiceProvider
-* **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst#readme
+* **NewRelic**: https://github.com/ekino/EkinoNewRelicBundle/blob/master/SILEX.rst
 * **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/qckanemoto/PaginationServiceProvider
 * **Pheanstalk**: https://github.com/lewisbaker/PheanstalkServiceProvider
 * **PHP Console**: https://github.com/barbushin/php-console-silex
@@ -136,9 +146,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **ReCaptcha**: https://github.com/romainneutron/ReCaptcha
 * **Respect/Validation**: https://github.com/royopa/respect-validation-service-provider
 * **Rest**: https://github.com/flintstones/Rest
-* **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
-* **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
-* **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Saxulum Assetic Twig**: https://github.com/saxulum/saxulum-assetic-twig-provider
 * **Saxulum Bootstrap**: https://github.com/saxulum/saxulum-bootstrap-provider
 * **Saxulum Bundle**: https://github.com/saxulum/saxulum-bundle-provider
@@ -148,7 +155,12 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Saxulum Translation**: https://github.com/saxulum/saxulum-translation-provider
 * **Saxulum Validator**: https://github.com/saxulum/saxulum-validator-provider
 * **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
+* **Sentry**: https://github.com/moriony/silex-sentry-provider
+* **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
+* **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
+* **StatsD**: https://github.com/php-loep/statsd
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
+* **Symfony Console**: https://github.com/LExpress/ConsoleServiceProvider
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Thumbnail Generator**: https://github.com/fzerorubigd/silex-lazy-thumbnail-generator
@@ -158,8 +170,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **Zend\Soap (client & server)**: https://github.com/Ibsciss/zend-soap-service-provider
-* **Sentry**: https://github.com/moriony/silex-sentry-provider
-* **StatsD**: https://github.com/php-loep/statsd
 
 #### Outdated
 
