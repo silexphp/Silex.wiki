@@ -29,6 +29,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
 * **PropelServiceProvider**: https://github.com/propelorm/PropelServiceProvider
+* **RedBean ORM**: https://github.com/ivoba/redbean-service-provider
 * **Respect/Relational**: https://github.com/williancarminato/respect-relational-silex-provider
 * **Spot**: https://github.com/psamatt/SpotServiceProvider
 
