@@ -1,5 +1,18 @@
 Here's a list of third-party service providers (extensions) for Silex 2.x:
 
+* [Assets](#assets)
+* [Caching](#caching)
+* [Config](#config)
+* [Console](#console)
+* [Database](#database)
+* [Developer tools](#developer-tools)
+* [Routing](#routing)
+* [Templating](#templating)
+* [Text formatting](#text-formatting)
+* [Translation](#translation)
+* [Validation](#validation)
+* [Other](#other)
+
 # Assets
 
 * **Assetic Twig (saxulum)**: https://packagist.org/packages/saxulum/saxulum-assetic-twig-provider
