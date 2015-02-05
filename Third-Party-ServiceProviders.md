@@ -122,6 +122,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Google Authenticator**: https://github.com/t-keller/GoogleAuthenticatorProvider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
+* **Gravatar**: https://github.com/EmanueleMinotto/GravatarServiceProvider
 * **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
@@ -171,6 +172,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Zend_Db API (from Zend Framework 1.x) and LESS compiler**: https://github.com/DrBenton/Silex-Providers
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **Zend\Soap (client & server)**: https://github.com/Ibsciss/zend-soap-service-provider
+* **Embedly**: https://github.com/EmanueleMinotto/EmbedlyServiceProvider
 
 #### Outdated
 
