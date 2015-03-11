@@ -111,6 +111,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
 * **Environment**: https://github.com/simblo/environment-service-provider
+* **Environment (dotenv)**: https://github.com/ivoba/dotenv-service-provider
 * **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
 * **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
