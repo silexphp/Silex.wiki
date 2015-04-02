@@ -98,6 +98,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Elasticsearch**: https://github.com/easybiblabs/silex-elastica
 * **ElasticsearchServiceProvider**: https://github.com/xmarcos/ElasticsearchServiceProvider for the official Elasticsearch Client.
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
+* **Solr**: https://github.com/BlueM/silex-solr-provider (Solr 4.*, ext/solr v2)
 
 # Other
 
