@@ -124,7 +124,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
 * **Gravatar**: https://github.com/EmanueleMinotto/GravatarServiceProvider
-* **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
 * **Managed-Service**: https://github.com/DerManoMann/managed-service
@@ -178,4 +177,5 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 #### Outdated
 
+* **Guzzle**: https://github.com/guzzle/guzzle-silex-extension
 * **RenderResponse**: https://github.com/tyaga/RenderResponseExtension
