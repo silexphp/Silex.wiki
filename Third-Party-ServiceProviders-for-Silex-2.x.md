@@ -20,6 +20,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Caching
 
 * **Zend Cache (devsdmf)**: https://packagist.org/packages/devsdmf/silex-zend-cache-provider
+* **Memcache service provider**: https://github.com/KuiKui/MemcacheServiceProvider
 
 # Config
 
