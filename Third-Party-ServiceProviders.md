@@ -126,6 +126,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Gravatar**: https://github.com/EmanueleMinotto/GravatarServiceProvider
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
+* **Mailgun**: https://github.com/AchrafSoltani/MailgunServiceProvider
 * **Managed-Service**: https://github.com/DerManoMann/managed-service
 * **Mandango**: https://github.com/mheap/Silex-Mandango
 * **Mcrypt**: https://github.com/psamatt/McryptServiceProvider
