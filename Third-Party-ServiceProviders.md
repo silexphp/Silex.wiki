@@ -22,6 +22,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Idiorm** https://github.com/arseniew/silex-idiorm-provider
 * **Illuminate Database**: https://packagist.org/packages/mattkirwan/illuminate-database-silex-service-provider
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
+* **Migrations**: https://github.com/AchrafSoltani/MigrationServiceProvider
 * **Mongo**: https://github.com/mheap/Silex-Mongo
 * **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
