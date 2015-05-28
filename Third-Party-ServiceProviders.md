@@ -161,6 +161,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Sentry**: https://github.com/moriony/silex-sentry-provider
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
+* **SFTP**: https://github.com/AchrafSoltani/SftpServiceProvider
 * **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
 * **StatsD**: https://github.com/php-loep/statsd
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
