@@ -178,6 +178,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Zend\Soap (client & server)**: https://github.com/Ibsciss/zend-soap-service-provider
 * **Embedly**: https://github.com/EmanueleMinotto/EmbedlyServiceProvider
 * **Doctrine DBAL Profiler**: https://github.com/Sorien/silex-dbal-profiler
+* **Guzzle**: https://github.com/rebangm/silex-guzzlehttp-provider
 
 #### Outdated
 
