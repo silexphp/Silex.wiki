@@ -60,6 +60,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Config (yaml, toml)**: https://github.com/yosymfony/ConfigServiceProvider
 * **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
 * **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
+* **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
 
 #### Outdated
 
@@ -74,6 +75,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Routing Annotations**: https://github.com/danadesrosiers/silex-annotation-provider
 * **Routing Service Provider**: https://github.com/marcojanssen/silex-routing-service-provider
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
+* **Content Negotiation**: https://github.com/dafiti/contentnegotiation-service-provider
 
 # Caching
 
@@ -82,6 +84,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Zend Cache**: https://github.com/devsdmf/silex-zend-cache-provider
+* **Caching Purpose**: https://github.com/dafiti/cache-service-provider
 
 # Text formatting
 
@@ -100,6 +103,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **ElasticsearchServiceProvider**: https://github.com/xmarcos/ElasticsearchServiceProvider for the official Elasticsearch Client.
 * **Solr**: https://github.com/mjakubowski/nutwerk-solr-extension
 * **Solr**: https://github.com/BlueM/silex-solr-provider (Solr 4.*, ext/solr v2)
+* **Solarium (Solr)** https://github.com/dafiti/solarium-service-provider
 
 # Other
 
@@ -128,6 +132,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Gravatar**: https://github.com/EmanueleMinotto/GravatarServiceProvider
 * **Imagine, Snappy**: https://github.com/GromNaN/SilexServiceProvider
 * **JMSSerializerBundle**: https://github.com/pink-tie/JMSSerializerServiceProvider
+* **Logger (Monolog)**: https://github.com/dafiti/logger-service-provider
 * **Mailgun**: https://github.com/AchrafSoltani/MailgunServiceProvider
 * **Managed-Service**: https://github.com/DerManoMann/managed-service
 * **Mandango**: https://github.com/mheap/Silex-Mandango
