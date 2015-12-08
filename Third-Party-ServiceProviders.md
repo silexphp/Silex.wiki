@@ -54,18 +54,18 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 # Config
 
-* **Config (ini)**: https://github.com/arturolinares/ConfigExtension
 * **Config (json)**: https://github.com/spantaleev/silex-provider-config
-* **Config (yaml)**: https://github.com/deralex/YamlConfigServiceProvider
-* **Config (yaml, toml)**: https://github.com/yosymfony/ConfigServiceProvider
-* **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
-* **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
-* **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
 * **Config (yaml)**: https://github.com/juuuuuu/YamlConfigServiceProvider
+* **Config (yaml)**: https://github.com/deralex/YamlConfigServiceProvider
+* **Config (toml, yaml)**: https://github.com/yosymfony/ConfigServiceProvider
+* **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
+* **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
+* **Vars (ini, json, php, toml, yaml, xml + Custom Loaders) https://github.com/m1/Vars
 
 #### Outdated
-
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension
+* **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
+* **Config (ini)**: https://github.com/arturolinares/ConfigExtension
 
 # Routing
 
