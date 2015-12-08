@@ -60,7 +60,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Config (toml, yaml)**: https://github.com/yosymfony/ConfigServiceProvider
 * **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
 * **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
-* **Vars (ini, json, php, toml, yaml, xml + Custom Loaders) https://github.com/m1/Vars
+* **Vars (ini, json, php, toml, yaml, xml + Custom Loaders)** https://github.com/m1/Vars
 
 #### Outdated
 * **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension
