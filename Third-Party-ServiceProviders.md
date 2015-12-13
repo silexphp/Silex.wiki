@@ -151,6 +151,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Postmark**: https://github.com/lewisbaker/PostmarkAppServiceProvider
 * **Predis**: https://github.com/mheap/Silex-Predis
 * **Profiler**: https://github.com/RafalFilipek/ProfilerServiceProvider
+* **Puli**: https://github.com/puli/silex-provider
 * **QR**: https://github.com/gonzalo123/qrserviceprovider
 * **RabbitMQ (AMQP)**: https://github.com/fiunchinho/rabbitmq-service-provider
 * **Rackspace Opencloud**: https://github.com/boxlight/php-opencloud-service-provider
