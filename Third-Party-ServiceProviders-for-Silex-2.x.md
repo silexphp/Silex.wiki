@@ -23,6 +23,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Memcache service provider**: https://github.com/KuiKui/MemcacheServiceProvider
 
 # Config
+* **Vars (env, ini, json, php, toml, yaml, xml + Custom Loaders)**: https://github.com/m1/Vars
 
 # Console
 
