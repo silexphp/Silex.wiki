@@ -62,11 +62,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
 * **Vars (env, ini, json, php, toml, yaml, xml + Custom Loaders)** https://github.com/m1/Vars
 
-#### Outdated
-* **Config (yaml)**: https://github.com/tyaga/LoadConfigExtension
-* **Wise (ini, json, php, xml, yaml)**: https://github.com/herrera-io/php-silex-wise
-* **Config (ini)**: https://github.com/arturolinares/ConfigExtension
-
 # Routing
 
 * **Accept Header Routing**: https://github.com/Point5Foundry/accept-header-service-provider
@@ -80,6 +75,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 # Caching
 
+* **StashSilex**: https://github.com/m1/StashSilex
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Zend Cache**: https://github.com/devsdmf/silex-zend-cache-provider
