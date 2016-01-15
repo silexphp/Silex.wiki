@@ -80,10 +80,8 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 
 # Caching
 
-* **General Purpose Caching**: https://github.com/CHH/cache-service-provider
 * **Memcache**: https://github.com/KuiKui/MemcacheServiceProvider
 * **Memcache**: https://github.com/mheap/Silex-Memcache
-* **Memcache**: https://github.com/RafalFilipek/MemcacheServiceProvider
 * **Zend Cache**: https://github.com/devsdmf/silex-zend-cache-provider
 * **Caching Purpose**: https://github.com/dafiti/cache-service-provider
 
