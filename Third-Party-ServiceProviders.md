@@ -100,6 +100,24 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Solr**: https://github.com/BlueM/silex-solr-provider (Solr 4.*, ext/solr v2)
 * **Solarium (Solr)** https://github.com/dafiti/solarium-service-provider
 
+# Code structuring
+
+* **Saxulum Bundle**: https://github.com/saxulum/saxulum-bundle-provider
+* **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
+
+# Security / authentication
+
+* **Google Authenticator**: https://github.com/t-keller/GoogleAuthenticatorProvider
+* **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
+* **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
+
+# Development tools
+
+* **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
+* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
+* **Doctrine DBAL Profiler**: https://github.com/Sorien/silex-dbal-profiler
+
+
 # Other
 
 * **Airbrake**: https://github.com/merqlove/airbrake-silex-service-provider
@@ -113,7 +131,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Embedly**: https://github.com/mheap/Silex-Embedly
 * **Environment**: https://github.com/simblo/environment-service-provider
 * **Environment (dotenv)**: https://github.com/ivoba/dotenv-service-provider
-* **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
 * **Facebook SDK**: https://github.com/erivello/FacebookServiceProvider (multi-applications)
 * **Facebook SDK**: https://github.com/tobiassjosten/FacebookServiceProvider
 * **Faker**: https://github.com/EmanueleMinotto/FakerServiceProvider
@@ -121,7 +138,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Foursquare**: https://github.com/chriswoodford/FoursquareServiceProvider
 * **Geocoder**: https://github.com/geocoder-php/GeocoderServiceProvider
 * **Google App Engine Login**: https://github.com/gonzalo123/silex-gae-login-provider
-* **Google Authenticator**: https://github.com/t-keller/GoogleAuthenticatorProvider
 * **Gravatar**: https://github.com/mheap/Silex-Gravatar
 * **Gravatar**: https://github.com/redpanda/GravatarServiceProvider
 * **Gravatar**: https://github.com/EmanueleMinotto/GravatarServiceProvider
@@ -154,23 +170,18 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Rest**: https://github.com/flintstones/Rest
 * **Saxulum Assetic Twig**: https://github.com/saxulum/saxulum-assetic-twig-provider
 * **Saxulum Bootstrap**: https://github.com/saxulum/saxulum-bootstrap-provider
-* **Saxulum Bundle**: https://github.com/saxulum/saxulum-bundle-provider
 * **Saxulum Console**: https://github.com/saxulum/saxulum-console
 * **Saxulum Controller**: https://github.com/saxulum/saxulum-controller-provider
 * **Saxulum Menu**: https://github.com/saxulum/saxulum-menu-provider
 * **Saxulum Translation**: https://github.com/saxulum/saxulum-translation-provider
 * **Saxulum Validator**: https://github.com/saxulum/saxulum-validator-provider
-* **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Sentry**: https://github.com/moriony/silex-sentry-provider
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
 * **SFTP**: https://github.com/AchrafSoltani/SftpServiceProvider
-* **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
-* **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
 * **StatsD**: https://github.com/php-loep/statsd
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
 * **Symfony Console**: https://github.com/LExpress/ConsoleServiceProvider
 * **Symfony Filesystem**: https://github.com/romainneutron/Silex-Filesystem-Service-Provider
-* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Thumbnail Generator**: https://github.com/fzerorubigd/silex-lazy-thumbnail-generator
 * **Twig templated Swift_Message builder**: https://github.com/qckanemoto/TwiggedSwiftMessageServiceProvider
 * **Twitter**: https://github.com/erikaheidi/ttools
@@ -179,7 +190,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Zend_Pdf**: https://github.com/erivello/PdfServiceProvider
 * **Zend\Soap (client & server)**: https://github.com/Ibsciss/zend-soap-service-provider
 * **Embedly**: https://github.com/EmanueleMinotto/EmbedlyServiceProvider
-* **Doctrine DBAL Profiler**: https://github.com/Sorien/silex-dbal-profiler
 * **Guzzle**: https://github.com/rebangm/silex-guzzlehttp-provider
 
 #### Outdated
