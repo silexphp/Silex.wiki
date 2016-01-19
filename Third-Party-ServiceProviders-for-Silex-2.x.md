@@ -11,6 +11,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * [Text formatting](#text-formatting)
 * [Translation](#translation)
 * [Validation](#validation)
+* [Code structuring](#code-structuring)
 * [Other](#other)
 
 # Assets
@@ -62,6 +63,10 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Validation
 
 * **Validator (saxulum)**: https://packagist.org/packages/saxulum/saxulum-validator-provider
+
+# Code structuring
+
+* **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
 
 # Other
 
