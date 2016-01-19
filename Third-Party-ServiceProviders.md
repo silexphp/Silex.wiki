@@ -164,6 +164,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Sentry**: https://github.com/moriony/silex-sentry-provider
 * **Service Register**: https://github.com/marcojanssen/silex-service-register-provider
 * **SFTP**: https://github.com/AchrafSoltani/SftpServiceProvider
+* **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
 * **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
 * **StatsD**: https://github.com/php-loep/statsd
 * **Swagger**: https://github.com/jdesrosiers/silex-swagger-provider
