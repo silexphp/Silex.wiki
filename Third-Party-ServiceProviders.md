@@ -8,9 +8,9 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * [Text formatting](#text-formatting)
 * [Payments](#payments)
 * [Search](#search)
-* [Code structuring](#Code structuring)
-* [Security / authentication](#Security / authentication)
-* [Development tools](#Development tools)
+* [Code structuring](#code-structuring)
+* [Security / authentication](#security-authentication)
+* [Development tools](#development-tools)
 * [Other](#other)
 
 # Database
