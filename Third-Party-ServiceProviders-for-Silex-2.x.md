@@ -12,7 +12,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * [Translation](#translation)
 * [Validation](#validation)
 * [Code structuring](#code-structuring)
-* [Security / Authentication](#security--anthentication)
+* [Security / Authentication](#security--authentication)
 * [Other](#other)
 
 # Assets
