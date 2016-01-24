@@ -12,6 +12,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * [Translation](#translation)
 * [Validation](#validation)
 * [Code structuring](#code-structuring)
+* [Security / Authentication](#security--anthentication)
 * [Other](#other)
 
 # Assets
@@ -30,6 +31,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Pimple CLI (gitory)**: https://packagist.org/packages/gitory/pimple-cli
 * **Symfony Console (saxulum)**: https://packagist.org/packages/saxulum/saxulum-console
+* **Silex Console**: https://github.com/quazardous/silex-console
+
 
 # Database
 
@@ -67,6 +70,11 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Code structuring
 
 * **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
+
+# Security / Authentication
+
+* **Silex User Pack**: https://github.com/quazardous/silex-user-pack (security with user provider and login form)
+
 
 # Other
 
