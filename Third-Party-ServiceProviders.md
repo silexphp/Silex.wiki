@@ -64,6 +64,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Config (php, json, yaml)**: https://github.com/igorw/ConfigServiceProvider
 * **Config (ini, json, php, yaml)**: https://github.com/dafiti/config-service-provider
 * **Vars (env, ini, json, php, toml, yaml, xml + Custom Loaders)** https://github.com/m1/Vars
+* **Config (json, yaml, php)**: https://github.com/GeckoPackages/GeckoSilexConfigService
 
 # Routing
 
@@ -83,6 +84,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Memcache**: https://github.com/mheap/Silex-Memcache
 * **Zend Cache**: https://github.com/devsdmf/silex-zend-cache-provider
 * **Caching Purpose**: https://github.com/dafiti/cache-service-provider
+* **Memcached (supports Mocking, logging)**: https://github.com/GeckoPackages/GeckoSilexMemcacheService
 
 # Text formatting
 
@@ -119,7 +121,6 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Saxulum WebProfiler (Doctrine Support)**: https://github.com/saxulum/saxulum-webprofiler-provider
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Doctrine DBAL Profiler**: https://github.com/Sorien/silex-dbal-profiler
-
 
 # Other
 
