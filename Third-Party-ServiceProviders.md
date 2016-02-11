@@ -36,6 +36,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **RedBean ORM**: https://github.com/ivoba/redbean-service-provider
 * **Respect/Relational**: https://github.com/williancarminato/respect-relational-silex-provider
 * **Spot**: https://github.com/psamatt/SpotServiceProvider
+* **HSAL(Handlersocket)**: https://github.com/Junker/HSAL
 
 #### Outdated
 
@@ -58,6 +59,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 # Config
 
 * **Config (json)**: https://github.com/spantaleev/silex-provider-config
+* **Config (yaml)**: https://github.com/Junker/YamlConfigurationServiceProvider
 * **Config (yaml)**: https://github.com/juuuuuu/YamlConfigServiceProvider
 * **Config (yaml)**: https://github.com/deralex/YamlConfigServiceProvider
 * **Config (toml, yaml)**: https://github.com/yosymfony/ConfigServiceProvider
@@ -76,7 +78,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Routing Service Provider**: https://github.com/marcojanssen/silex-routing-service-provider
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 * **Content Negotiation**: https://github.com/dafiti/contentnegotiation-service-provider
-
+* **YAML Routing Service Provider**: https://github.com/Junker/YamlRouteServiceProvider
 # Caching
 
 * **StashSilex**: https://github.com/m1/StashSilex
