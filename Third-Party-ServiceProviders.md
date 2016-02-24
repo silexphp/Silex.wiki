@@ -78,6 +78,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Saxulum Route/Controller**: https://github.com/saxulum/saxulum-route-controller-provider
 * **Content Negotiation**: https://github.com/dafiti/contentnegotiation-service-provider
 * **YAML Routing Service Provider**: https://github.com/Junker/YamlRouteServiceProvider
+
 # Caching
 
 * **StashSilex**: https://github.com/m1/StashSilex
@@ -116,6 +117,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Google Authenticator**: https://github.com/t-keller/GoogleAuthenticatorProvider
 * **SimpleUser**: https://github.com/jasongrimes/silex-simpleuser (A simple, extensible user provider for the security service, with related features for user authentication and administration.)
 * **Facebook Connect**: https://github.com/GromNaN/FacebookServiceProvider
+* **Steam Community**: https://github.com/RafalNiewinski/Silex-SteamAuth
 
 # Development tools
 
