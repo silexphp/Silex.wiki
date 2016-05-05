@@ -47,6 +47,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Developer tools
 
+* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
+* **Symfony VarDumper** (use WebProfiler): https://github.com/jeromemacias/Silex-Debug
 * **Whoops Provider (texthtml)**: https://packagist.org/packages/texthtml/whoops-silex
 
 # Routing
@@ -80,6 +82,4 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Other
 
 * **Ldap Authentication** https://github.com/DerManoMann/ldap-auth-service-provider
-* **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
-* **Symfony VarDumper** (use WebProfiler): https://github.com/jeromemacias/Silex-Debug
 * **Doctrine DBAL Profiler** (uses WebProfiler) https://github.com/Sorien/silex-dbal-profiler
