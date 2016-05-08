@@ -13,7 +13,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * [Validation](#validation)
 * [Code structuring](#code-structuring)
 * [Security / Authentication](#security--authentication)
-* [Other](#other)
 
 # Assets
 
@@ -47,6 +46,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Developer tools
 
+* **Doctrine DBAL Profiler** (uses WebProfiler) https://github.com/Sorien/silex-dbal-profiler
+* **Swiftmailer Profiler** (uses WebProfiler) https://github.com/texthtml/silex-swiftmailer-profiler
 * **Symfony WebProfiler**: https://github.com/sensiolabs/Silex-WebProfiler
 * **Symfony VarDumper** (use WebProfiler): https://github.com/jeromemacias/Silex-Debug
 * **Whoops Provider (texthtml)**: https://packagist.org/packages/texthtml/whoops-silex
@@ -76,10 +77,5 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Security / Authentication
 
-* **Silex User Pack**: https://github.com/quazardous/silex-user-pack (security with user provider and login form)
-
-
-# Other
-
 * **Ldap Authentication** https://github.com/DerManoMann/ldap-auth-service-provider
-* **Doctrine DBAL Profiler** (uses WebProfiler) https://github.com/Sorien/silex-dbal-profiler
+* **Silex User Pack**: https://github.com/quazardous/silex-user-pack (security with user provider and login form)
