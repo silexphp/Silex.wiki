@@ -43,7 +43,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **FluentPDO Service Provider (alexantr)**: https://packagist.org/packages/alexantr/fluentpdo-service-provider
 * **Medoo Service Provider (alexantr)**: https://packagist.org/packages/alexantr/medoo-service-provider
 * **Pomm (PostgreSQL)**: https://packagist.org/packages/pomm-project/pomm-service-provider
-* **Predis**: https://github.com/nrk/PredisServiceProvider
+* **Predis (Redis)**: https://github.com/nrk/PredisServiceProvider
 # Developer tools
 
 * **Doctrine DBAL Profiler** (uses WebProfiler) https://github.com/Sorien/silex-dbal-profiler
