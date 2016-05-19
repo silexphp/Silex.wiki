@@ -22,6 +22,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Zend Cache (devsdmf)**: https://packagist.org/packages/devsdmf/silex-zend-cache-provider
 * **Memcache service provider**: https://github.com/KuiKui/MemcacheServiceProvider
+* **Memcached (supports Mocking, logging)**: https://github.com/GeckoPackages/GeckoSilexMemcacheService
 
 # Config
 * **Vars (env, ini, json, php, toml, yaml, xml + Custom Loaders)**: https://github.com/m1/Vars
