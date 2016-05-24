@@ -33,6 +33,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Pimple CLI (gitory)**: https://packagist.org/packages/gitory/pimple-cli
 * **Symfony Console (saxulum)**: https://packagist.org/packages/saxulum/saxulum-console
 * **Silex Console**: https://github.com/quazardous/silex-console
+* **Silex Console**: https://packagist.org/packages/ivoba/console-service-provider
 
 
 # Database
@@ -46,6 +47,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Medoo Service Provider (alexantr)**: https://packagist.org/packages/alexantr/medoo-service-provider
 * **Pomm (PostgreSQL)**: https://packagist.org/packages/pomm-project/pomm-service-provider
 * **Predis (Redis)**: https://github.com/nrk/PredisServiceProvider
+* **RedBean ORM**: https://packagist.org/packages/ivoba/redbean-service-provider
+
 # Developer tools
 
 * **Doctrine DBAL Profiler** (uses WebProfiler) https://github.com/Sorien/silex-dbal-profiler
