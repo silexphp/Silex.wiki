@@ -36,6 +36,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **RedBean ORM**: https://github.com/ivoba/redbean-service-provider
 * **Respect/Relational**: https://github.com/williancarminato/respect-relational-silex-provider
 * **Spot**: https://github.com/psamatt/SpotServiceProvider
+* **HandlerSocket**: https://github.com/Junker/HandlerSocketServiceProvider
 
 #### Outdated
 
