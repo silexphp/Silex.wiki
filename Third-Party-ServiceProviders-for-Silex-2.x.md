@@ -13,6 +13,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * [Validation](#validation)
 * [Code structuring](#code-structuring)
 * [Security / Authentication](#security--authentication)
+* [Other](#other)
 
 # Assets
 
@@ -84,3 +85,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Ldap Authentication** https://github.com/DerManoMann/ldap-auth-service-provider
 * **Silex User Pack**: https://github.com/quazardous/silex-user-pack (security with user provider and login form)
+
+# Other
+
+* **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/ttskch/PaginationServiceProvider
