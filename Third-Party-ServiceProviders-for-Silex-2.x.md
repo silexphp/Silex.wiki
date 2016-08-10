@@ -45,7 +45,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Doctrine ORM Manager Registry Provider (saxulum)**: https://packagist.org/packages/saxulum/saxulum-doctrine-orm-manager-registry-provider
 * **Eloquent ORM / Capsule Service Provider (jguyomard)**: https://github.com/jguyomard/silex-capsule-eloquent
 * **FluentPDO Service Provider (alexantr)**: https://packagist.org/packages/alexantr/fluentpdo-service-provider
-* **Medoo Service Provider (alexantr)**: https://packagist.org/packages/alexantr/medoo-service-provider
 * **Pomm (PostgreSQL)**: https://packagist.org/packages/pomm-project/pomm-service-provider
 * **Predis (Redis)**: https://github.com/nrk/PredisServiceProvider
 * **RedBean ORM**: https://packagist.org/packages/ivoba/redbean-service-provider
