@@ -88,3 +88,4 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Other
 
 * **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/ttskch/PaginationServiceProvider
+* **Gearman client service provider**: https://github.com/GeckoPackages/GeckoSilexGearmanService
