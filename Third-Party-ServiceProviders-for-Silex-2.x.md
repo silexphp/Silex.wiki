@@ -26,7 +26,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Memcached (supports Mocking, logging)**: https://github.com/GeckoPackages/GeckoSilexMemcacheService
 
 # Config
-* **Vars (env, ini, json, php, toml, yaml, xml + Custom Loaders)**: https://github.com/m1/Vars
 * **Config (json, yaml, php)**: https://github.com/GeckoPackages/GeckoSilexConfigService
 
 # Console
