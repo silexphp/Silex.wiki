@@ -84,6 +84,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Ldap Authentication** https://github.com/DerManoMann/ldap-auth-service-provider
 * **Silex User Pack**: https://github.com/quazardous/silex-user-pack (security with user provider and login form)
+* **Cross-origin resource sharing (CORS)**: https://github.com/jdesrosiers/silex-cors-provider
 
 # Other
 
