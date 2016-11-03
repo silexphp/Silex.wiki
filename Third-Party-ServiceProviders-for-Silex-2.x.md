@@ -63,6 +63,8 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 # Templating
 
+* **Mustache.php**: https://github.com/bobthecow/mustache-silex-provider
+
 # Text formatting
 
 * **Autolinking**: https://github.com/freepius/Silex-Autolink (*Silex 2.0* adaptation of [Nicl](https://github.com/nicl/Silex-Autolink) package)
