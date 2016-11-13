@@ -92,3 +92,4 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/ttskch/PaginationServiceProvider
 * **Gearman client service provider**: https://github.com/GeckoPackages/GeckoSilexGearmanService
+* **Google Cloud PHP Service Provider**: https://github.com/wethinkright/google-cloud-silex
