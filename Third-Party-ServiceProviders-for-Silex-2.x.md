@@ -64,6 +64,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Templating
 
 * **Mustache.php**: https://github.com/bobthecow/mustache-silex-provider
+* **Symfony PhpEngine**: https://github.com/litek/silex-php-engine
 
 # Text formatting
 
