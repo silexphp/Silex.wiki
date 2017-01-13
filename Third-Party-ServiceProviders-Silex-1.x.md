@@ -134,6 +134,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Autolinking**: https://github.com/nicl/Silex-Autolink
 * **AWS SDK for PHP**: https://github.com/aws/aws-sdk-php-silex
 * **Buzz**: https://github.com/marcw/silex-buzz-extension
+* **Breadcrumbs Service Provider**: https://github.com/nymo/silex-twig-breadcrumb-extension
 * **Content Negotiation**: https://github.com/jdesrosiers/silex-conneg-provider
 * **CORS**: https://github.com/jdesrosiers/silex-cors-provider
 * **Embedly**: https://github.com/mheap/Silex-Embedly
