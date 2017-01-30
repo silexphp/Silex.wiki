@@ -10,7 +10,7 @@ Silex 2.x now uses a minimum of Symfony 2.8 and Pimple 3.0.
 
 **BC Break:** Updated Pimple to 3.0
 
-Due to the upgrade to Pimple 3.0, the way shared services are defined has been greatly simplified: services are now shared by default. If you rely on the old non-shared/factory behaviour, there's also a new way to define such services.
+The upgrade to Pimple 3.0 has greatly simplified the way shared services are defined: services are now shared by default. If you rely on the old non-shared/factory behaviour, there's also a new way to define such services.
 
 Silex 1.x shared service:
 
