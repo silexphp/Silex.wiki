@@ -18,6 +18,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Assets
 
 * **Assetic Twig (saxulum)**: https://packagist.org/packages/saxulum/saxulum-assetic-twig-provider
+* **ImageStack** "on the fly" thumbnail stack: https://github.com/quazardous/SilexImageStack/
 
 # Caching
 
