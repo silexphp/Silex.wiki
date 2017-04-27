@@ -97,3 +97,4 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Gearman client service provider**: https://github.com/GeckoPackages/GeckoSilexGearmanService
 * **Google Cloud PHP Service Provider**: https://github.com/wethinkright/google-cloud-silex
 * **Breadcrumbs Service Provider**: https://github.com/nymo/silex-twig-breadcrumb-extension
+* **Workflow Service Provider**: https://github.com/angyvolin/silex-workflow
