@@ -98,3 +98,4 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 * **Google Cloud PHP Service Provider**: https://github.com/wethinkright/google-cloud-silex
 * **Breadcrumbs Service Provider**: https://github.com/nymo/silex-twig-breadcrumb-extension
 * **Workflow Service Provider**: https://github.com/angyvolin/silex-workflow
+* **Telegram SDK Service Provider**: https://github.com/ahoulgrave/telegram-silex-provider
