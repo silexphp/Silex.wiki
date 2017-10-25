@@ -84,6 +84,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Code structuring
 
 * **Silex Pack**: https://github.com/quazardous/silex-pack (A bundle like framework for Silex 2 with Twig, Assetic, Doctrine ORM, Console, configs, etc)
+* **Silex Skeleton**: https://github.com/awurth/silex
 
 # Security / Authentication
 
