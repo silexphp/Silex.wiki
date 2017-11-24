@@ -29,6 +29,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **Migrations**: https://github.com/AchrafSoltani/MigrationServiceProvider
 * **Mongo**: https://github.com/mheap/Silex-Mongo
 * **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
+* **PDO (liquidbox)**: https://packagist.org/packages/liquidbox/silex-pdo
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
