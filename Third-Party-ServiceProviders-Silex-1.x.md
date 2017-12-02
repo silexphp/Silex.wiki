@@ -28,8 +28,8 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **KyotoTycoon**: https://github.com/heavenshell/php-silex-kyototycoon
 * **Migrations**: https://github.com/AchrafSoltani/MigrationServiceProvider
 * **Mongo**: https://github.com/mheap/Silex-Mongo
+* **PDO**: https://github.com/liquidbox/silex-pdo
 * **PDO**: https://packagist.org/packages/csanquer/pdo-service-provider
-* **PDO (liquidbox)**: https://packagist.org/packages/liquidbox/silex-pdo
 * **PHP-ActiveRecord**: https://github.com/ruckuus/ActiveRecordServiceProvider
 * **Pomm**: https://github.com/chanmix51/PommServiceProvider
 * **Predis**: https://github.com/nrk/PredisServiceProvider
@@ -53,6 +53,7 @@ Here's a list of third-party service providers (extensions) for Silex 1.x:
 * **HamlPHP**: https://github.com/hamlphp/Silex-HamlPHP
 * **Mustache.php**: https://github.com/bobthecow/mustache-silex-provider
 * **PHPTAL**: https://github.com/brtriver/PHPTALServiceProvider
+* **Plates**: https://github.com/liquidbox/silex-plates
 * **Smarty**: https://github.com/FractalizeR/Silex_SmartyServiceProvider
 * **Symfony PhpEngine**: https://github.com/litek/silex-php-engine
 * **XSLTemplate**: https://github.com/kucherenko/Silex-XSLTemplate
