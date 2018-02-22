@@ -24,11 +24,7 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 
 * **Zend Cache (devsdmf)**: https://packagist.org/packages/devsdmf/silex-zend-cache-provider
 * **Memcache service provider**: https://github.com/KuiKui/MemcacheServiceProvider
-* **Memcached (supports Mocking, logging)**: https://github.com/GeckoPackages/GeckoSilexMemcacheService
 * **Doctrine Cache**: https://github.com/CHH/cache-service-provider
-
-# Config
-* **Config (json, yaml, php)**: https://github.com/GeckoPackages/GeckoSilexConfigService
 
 # Console
 
@@ -98,7 +94,6 @@ Here's a list of third-party service providers (extensions) for Silex 2.x:
 # Other
 
 * **Pagination (Wrapper of KnpPaginatorBundle)**: https://github.com/ttskch/PaginationServiceProvider
-* **Gearman client service provider**: https://github.com/GeckoPackages/GeckoSilexGearmanService
 * **Google Cloud PHP Service Provider**: https://github.com/wethinkright/google-cloud-silex
 * **Breadcrumbs Service Provider**: https://github.com/nymo/silex-twig-breadcrumb-extension
 * **Workflow Service Provider**: https://github.com/angyvolin/silex-workflow
